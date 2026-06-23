@@ -1,0 +1,47 @@
+﻿# Keil / MDK-ARM 编译产物
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.map
+*.htm
+*.bak
+*.lnp
+*.sct
+*.dep
+*.iex
+*.build_log.htm
+*.lst
+
+# Keil 用户配置
+*.uvguix.*
+
+# 编译输出目录
+stik_box/
+Objects/
+Listings/
+Debug/
+Release/
+
+# Qoder / VS Code
+.qoder/
+.vscode/
+.clangd
+compile_commands.json
+*.code-workspace
+
+# JLink 调试日志
+JLinkLog.txt
+JLinkSettings.ini
+
+# CubeMX 生成/临时
+.mxproject
+
+# 系统垃圾
+.DS_Store
+Thumbs.db
+*.orig
+
+# 日志
+*.log
